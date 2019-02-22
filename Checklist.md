@@ -10,6 +10,7 @@ Webpages-
 2. Events
 - [ ] Request Speaker: Leaderboard + Suggest New
 - [ ] Request to present your new arXiv paper
+- [ ] Past Event Thumbnails
 3. Grants
 - [ ] Mini-Grants to buy a book
 4. Setup local chapters
