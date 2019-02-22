@@ -1,12 +1,9 @@
 Webpages-
 
 1. Home = About
-
-   [ ] Mentorship Request 
-
-   [ ] Submit CV
-
-   [ ] Payment Gateway
+- [ ] Mentorship Request 
+- [ ] Submit CV
+- [x] Payment Gateway
 2. Events
    [ ] Request Speaker: Leaderboard + Suggest New
    [ ] Request to present your new arXiv paper
