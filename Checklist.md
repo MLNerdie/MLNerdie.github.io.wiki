@@ -23,12 +23,14 @@ Footer Links:
 - [ ] Bitcoin / Ethereum
 - [ ] PayPal
 - [ ] UPI
-2. Facebook
-3. Twitter
+2. Spread the word
+- [ ] Facebook
+- [ ] Twitter
 4. SignUp for Mailing List
 - [ ] Organization Mailing List
 - [ ] Reading Group Mailing List
 5. Affiliations
 - [ ] Companies
 - [ ] Universities & Labs
-
+6. Github
+- [ ] Icon (redirected to Github org page)
