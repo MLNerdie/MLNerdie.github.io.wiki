@@ -1,5 +1,8 @@
 Webpages-
 
+- [ ] Set up business emails: hello@mlnerdie.tech / abi@mlnerdie.tech / speak@mlnerdie.tech / complaints@mlnerdie.tech 
+- Integrate them via google groups
+
 1. Home = About
 - [ ] Mentorship Request 
 - [ ] Submit CV
@@ -11,6 +14,7 @@ Webpages-
 - [ ] Mini-Grants to buy a book
 4. Setup local chapters
 - [ ] Guidelines & Handbook
+= [ ] Create a Google Group to set up emails etc
 5. Code of Conduct
 - [x] Draft Code of Conduct 
 
