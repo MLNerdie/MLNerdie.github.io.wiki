@@ -1,0 +1,29 @@
+Webpages-
+
+1. Home = About
+   [ ] Mentorship Request 
+   [ ] Submit CV
+   [ ] Payment Gateway
+2. Events
+   [ ] Request Speaker: Leaderboard + Suggest New
+   [ ] Request to present your new arXiv paper
+3. Grants
+   [ ] Mini-Grants to buy a book
+4. Setup local chapters
+   [ ] Guidelines & Handbook
+5. Code of Conduct
+
+Footer Links: 
+1. Donate
+   [ ] Bitcoin / Ethereum
+   [ ] PayPal
+   [ ] UPI
+2. Facebook
+3. Twitter
+4. SignUp for Mailing List
+   [ ] Organization Mailing List
+   [ ] Reading Group Mailing List
+5. Affiliations
+   [ ] Companies
+   [ ] Universities & Labs
+
