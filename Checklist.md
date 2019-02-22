@@ -13,6 +13,7 @@ Webpages-
 - [ ] Guidelines & Handbook
 5. Code of Conduct
 - [x] Draft Code of Conduct 
+
 Footer Links: 
 1. Donate
 - [ ] Bitcoin / Ethereum
