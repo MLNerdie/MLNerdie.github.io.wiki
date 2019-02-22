@@ -1,6 +1,6 @@
 Webpages-
 
-- [ ] Set up business emails: hello@mlnerdie.tech / abi@mlnerdie.tech / speak@mlnerdie.tech / complaints@mlnerdie.tech 
+- Set up business emails: hello@mlnerdie.tech / abi@mlnerdie.tech / speak@mlnerdie.tech / complaints@mlnerdie.tech 
 - Integrate them via google groups
 
 1. Home = About
